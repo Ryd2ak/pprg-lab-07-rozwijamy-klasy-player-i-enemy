@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "pprg-lab07-rozwijamy-klasy-player-i-enemy/1.0.0": {
+        "runtime": {
+          "pprg-lab07-rozwijamy-klasy-player-i-enemy.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "pprg-lab07-rozwijamy-klasy-player-i-enemy/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/bin/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/bin/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.deps.json
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/bin/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.runtimeconfig.json
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/bin/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.dll
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/bin/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.pdb
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.GeneratedMSBuildEditorConfig.editorconfig
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.AssemblyInfoInputs.cache
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.AssemblyInfo.cs
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.csproj.CoreCompileInputs.cache
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.dll
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/refint/pprg-lab07-rozwijamy-klasy-player-i-enemy.dll
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.pdb
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/pprg-lab07-rozwijamy-klasy-player-i-enemy.genruntimeconfig.cache
+/home/rydzak/Projekty/VSCode/C#/pprg-lab07-rozwijamy-klasy-player-i-enemy/obj/Debug/net10.0/ref/pprg-lab07-rozwijamy-klasy-player-i-enemy.dll
